@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temat 2 - Modele Danych</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+   <header class="hero" style="padding: 6rem 0 4rem;">
+        
+        <a href="index.html">
+            <img src="https://cdn-icons-png.freepik.com/512/6539/6539515.png" class="home-btn" alt="Strona Główna">
+        </a>
+        <div class="container">
+            <div class="topic-number">10</div>
+            <h1>Bezpieczeństwo i Tajemnica</h1>
+            <p class="subtitle">Ochrona danych, uprawnienia i aspekty prawne.</p>
+        </div>
+    </header>
+
+    <section class="container content-section">
+        <div style="background: rgba(59,130,246,0.1); border-left: 4px solid var(--primary); padding: 20px; margin-bottom: 40px; border-radius: 0 10px 10px 0;">
+            <strong style="color: var(--primary);">Bezpieczeństwo:</strong> Dane to najcenniejszy zasób firmy. Administrator bazy danych (DBA) musi dbać o to, by nie wpadły w niepowołane ręce (Tajemnica Zawodowa / RODO).
+        </div>
+
+        <h2>1. Triada bezpieczeństwa (CIA)</h2>
+        <p>W bezpieczeństwie informacji wyróżniamy trzy filary:</p>
+        <ul style="margin-left: 20px; margin-bottom: 20px; color: var(--text-secondary);">
+            <li><strong>Poufność (Confidentiality):</strong> Dostęp mają tylko uprawnieni.</li>
+            <li><strong>Integralność (Integrity):</strong> Dane nie mogą być zmienione przez przypadek lub wirusa.</li>
+            <li><strong>Dostępność (Availability):</strong> Baza działa wtedy, kiedy jest potrzebna (ochrona przed atakami DDoS).</li>
+        </ul>
+
+       <div class="img-placeholder">
+    <img src="10.jpg" alt="baza" >
+</div>
+
+        <h2>2. Zarządzanie uprawnieniami (DCL)</h2>
+        <p>W bazie danych nigdy nie pracujemy na koncie 'root' (administratora). Tworzymy użytkowników o ograniczonych prawach.</p>
+
+        <table style="width: 100%; border-collapse: collapse; margin: 30px 0; border: 1px solid #334155;">
+            <thead>
+                <tr style="background: var(--dark-secondary); text-align: left;">
+                    <th style="padding: 15px; color: var(--primary);">Komenda SQL</th>
+                    <th style="padding: 15px; color: var(--primary);">Opis</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr style="border-bottom: 1px solid #334155;">
+                    <td style="padding: 15px;"><code>CREATE USER</code></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Tworzy nowego użytkownika z hasłem.</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #334155;">
+                    <td style="padding: 15px;"><code>GRANT</code></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Nadaje uprawnienia (np. tylko do odczytu tabeli SELECT).</td>
+                </tr>
+                <tr>
+                    <td style="padding: 15px;"><code>REVOKE</code></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Odbiera wcześniej nadane uprawnienia.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>3. Przykład nadania uprawnień</h2>
+        <div class="code-block">
+-- Stwórz użytkownika 'stażysta'
+CREATE USER 'stazysta'@'localhost' IDENTIFIED BY 'haslo123';
+
+-- Pozwól mu tylko czytać tabelę Klienci (nie może nic usunąć!)
+GRANT SELECT ON Sklep.Klienci TO 'stazysta'@'localhost';
+        </div>
+    </section>
+    <footer class="footer">
+        <p>Daniel Prajsnar klasa 3j</p>
+        <p>2026</p>
+    </footer>
+
+</body>
+</html>

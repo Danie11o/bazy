@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temat 1 - Bazy Danych</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+   
+<header class="hero" style="padding: 6rem 0 4rem;">
+        
+        <a href="index.html">
+            <img src="https://cdn-icons-png.freepik.com/512/6539/6539515.png" class="home-btn" alt="Strona Główna">
+        </a>
+        
+        <div class="container">
+            <div class="topic-number">01</div>
+            <h1>Pojęcie i definicje baz danych</h1>
+            <p class="subtitle">Wprowadzenie do świata systemów gromadzenia informacji.</p>
+        </div>
+        <a href="index.html">
+            <img src="https://cdn-icons-png.freepik.com/512/6539/6539515.png" class="home-btn" alt="Strona Główna">
+        </a>
+    </header>
+
+
+    <section class="container content-section">
+        
+        <div style="background: rgba(59,130,246,0.1); border-left: 4px solid var(--primary); padding: 20px; margin-bottom: 40px; border-radius: 0 10px 10px 0;">
+            <strong style="color: var(--primary);">W skrócie:</strong> Baza danych to cyfrowy odpowiednik kartoteki, który pozwala na szybkie wyszukiwanie, dodawanie i sortowanie informacji przez wielu użytkowników jednocześnie.
+        </div>
+
+        <h2>1. Czym jest baza danych?</h2>
+        <p>
+            W najprostszym ujęciu, baza danych (ang. <em>Database</em>) to uporządkowany zbiór danych, które są przechowywane w systemie komputerowym. W przeciwieństwie do zwykłych plików tekstowych lub arkuszy kalkulacyjnych, bazy danych są zaprojektowane tak, aby obsłużyć ogromne ilości informacji w sposób bezpieczny i wydajny.
+        </p>
+        <p>
+            Kluczowym elementem jest tutaj <strong>struktura</strong>. Dane nie są wrzucane "luzem", lecz są organizowane w tabele, rekordy i pola, co pozwala na ich błyskawiczne filtrowanie.
+        </p>
+
+   <div class="img-placeholder">
+    <img src="1.png" alt="baza">
+</div>
+
+        <h2>2. Przykład z życia: Sklep Internetowy</h2>
+        <p>
+            Wyobraź sobie sklep internetowy, np. Allegro czy Amazon. Baza danych jest tam mózgiem operacji. Kiedy klikasz "Kup teraz", dzieje się kilka rzeczy jednocześnie:
+        </p>
+        <ul style="margin-bottom: 30px; margin-left: 20px; color: var(--text-secondary);">
+            <li style="margin-bottom: 10px;">Baza sprawdza w tabeli <strong>Magazyn</strong>, czy towar jest dostępny.</li>
+            <li style="margin-bottom: 10px;">Baza zapisuje Twoje dane w tabeli <strong>Zamówienia</strong>.</li>
+            <li style="margin-bottom: 10px;">Baza odejmuje 1 sztukę towaru ze stanu magazynowego.</li>
+        </ul>
+
+        <h2>3. Kluczowe właściwości (ACID)</h2>
+        <p>Profesjonalne bazy danych muszą spełniać standard ACID. Gwarantuje to, że pieniądze nie znikną z konta podczas przelewu.</p>
+        
+        <table style="width: 100%; border-collapse: collapse; margin: 30px 0; border: 1px solid #334155;">
+            <thead>
+                <tr style="background: var(--dark-secondary); text-align: left;">
+                    <th style="padding: 15px; color: var(--primary);">Cecha</th>
+                    <th style="padding: 15px; color: var(--primary);">Opis</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr style="border-bottom: 1px solid #334155;">
+                    <td style="padding: 15px;"><strong>A - Atomowość</strong></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Transakcja wykonuje się w całości albo wcale (nie może się zatrzymać w połowie).</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #334155;">
+                    <td style="padding: 15px;"><strong>C - Spójność</strong></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Dane po operacji muszą być poprawne (zgodne z regułami bazy).</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #334155;">
+                    <td style="padding: 15px;"><strong>I - Izolacja</strong></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Dwie osoby kupujące ten sam bilet w tej samej sekundzie nie przeszkadzają sobie.</td>
+                </tr>
+                <tr>
+                    <td style="padding: 15px;"><strong>D - Trwałość</strong></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Gdy system potwierdzi zapis, dane nie zginą nawet jak wyłączą prąd.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>4. Jak to wygląda w kodzie?</h2>
+        <p>Do komunikacji z bazą używamy języka SQL. Oto przykład utworzenia prostej bazy:</p>
+
+        <div class="code-block">
+-- Tworzenie nowej bazy danych
+CREATE DATABASE sklep_internetowy;
+
+-- Wybranie bazy do użycia
+USE sklep_internetowy;
+
+-- Komentarz: Baza jest gotowa do tworzenia tabel
+        </div>
+
+    </section>
+
+    <footer class="footer">
+        <p>Daniel Prajsnar klasa 3j</p>
+        <p>2026</p>
+    </footer>
+
+</body>
+</html>

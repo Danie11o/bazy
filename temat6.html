@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temat 2 - Modele Danych</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    
+
+<header class="hero" style="padding: 6rem 0 4rem;">
+    <a href="index.html">
+            <img src="https://cdn-icons-png.freepik.com/512/6539/6539515.png" class="home-btn" alt="Strona Główna">
+        </a>
+        <div class="container">
+            <div class="topic-number">06</div>
+            <h1>Projektowanie Baz Danych</h1>
+            <p class="subtitle">Od pomysłu do gotowej struktury.</p>
+        </div>
+    </header>
+
+    <section class="container content-section">
+        <div style="background: rgba(59,130,246,0.1); border-left: 4px solid var(--primary); padding: 20px; margin-bottom: 40px; border-radius: 0 10px 10px 0;">
+            <strong style="color: var(--primary);">Proces projektowania:</strong> Nie siadamy od razu do komputera. Najpierw trzeba przemyśleć strukturę. To jak budowa domu – najpierw szkic, potem plany architekta, na końcu murowanie.
+        </div>
+
+        <h2>1. Trzy etapy projektowania</h2>
+        
+        <table style="width: 100%; border-collapse: collapse; margin: 30px 0; border: 1px solid #334155;">
+            <thead>
+                <tr style="background: var(--dark-secondary); text-align: left;">
+                    <th style="padding: 15px; color: var(--primary);">Etap</th>
+                    <th style="padding: 15px; color: var(--primary);">Opis czynności</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr style="border-bottom: 1px solid #334155;">
+                    <td style="padding: 15px;"><strong>1. Konceptualny</strong></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Rozmowa z klientem. Ustalenie, jakie obiekty (encje) są potrzebne. Rysujemy proste schematy bez detali technicznych.</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #334155;">
+                    <td style="padding: 15px;"><strong>2. Logiczny</strong></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Dobieramy atrybuty, klucze i relacje. Powstaje schemat ERD, ale jeszcze bez wyboru konkretnego systemu (MySQL/Oracle).</td>
+                </tr>
+                <tr>
+                    <td style="padding: 15px;"><strong>3. Fizyczny</strong></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Wdrożenie. Piszemy kod SQL, ustalamy typy danych (np. VARCHAR(50)) i tworzymy bazę na serwerze.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="img-placeholder">
+    <img src="6.png" alt="baza" >
+</div>
+
+        <h2>2. Złote zasady projektowania</h2>
+        <ul style="margin-left: 20px; color: var(--text-secondary);">
+            <li>Każda tabela musi mieć <strong>Klucz Główny</strong>.</li>
+            <li>Unikaj powtarzania danych (Redundancja) – od tego jest normalizacja.</li>
+            <li>Nazywaj tabele i kolumny w sposób zrozumiały (np. <em>data_urodzenia</em> zamiast <em>d1</em>).</li>
+        </ul>
+    </section>
+    <footer class="footer">
+        <p>Daniel Prajsnar klasa 3j</p>
+        <p>2026</p>
+    </footer>
+
+</body>
+</html>

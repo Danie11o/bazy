@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temat 2 - Modele Danych</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    
+
+<header class="hero" style="padding: 6rem 0 4rem;">
+    <a href="index.html">
+            <img src="https://cdn-icons-png.freepik.com/512/6539/6539515.png" class="home-btn" alt="Strona Główna">
+        </a>
+        <div class="container">
+            <div class="topic-number">07</div>
+            <h1>Relacje między tabelami</h1>
+            <p class="subtitle">Jak połączyć dane w logiczną całość.</p>
+        </div>
+    </header>
+
+    <section class="container content-section">
+        <div style="background: rgba(59,130,246,0.1); border-left: 4px solid var(--primary); padding: 20px; margin-bottom: 40px; border-radius: 0 10px 10px 0;">
+            <strong style="color: var(--primary);">Relacyjna Baza Danych:</strong> Jej siłą nie są same tabele, ale to, jak są ze sobą powiązane. Dzięki relacjom możemy połączyć "Jana Kowalskiego" z jego "Zamówieniami".
+        </div>
+
+        <h2>1. Typy relacji (Związków)</h2>
+        <p>Wyróżniamy trzy główne typy powiązań między tabelami:</p>
+
+        <table style="width: 100%; border-collapse: collapse; margin: 30px 0; border: 1px solid #334155;">
+            <thead>
+                <tr style="background: var(--dark-secondary); text-align: left;">
+                    <th style="padding: 15px; color: var(--primary);">Symbol</th>
+                    <th style="padding: 15px; color: var(--primary);">Typ</th>
+                    <th style="padding: 15px; color: var(--primary);">Przykład</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr style="border-bottom: 1px solid #334155;">
+                    <td style="padding: 15px;"><strong>1:1</strong></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Jeden do Jednego</td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Jeden obywatel ma jeden numer PESEL. Jeden PESEL należy do jednego obywatela.</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #334155;">
+                    <td style="padding: 15px;"><strong>1:N</strong></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Jeden do Wielu</td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Jedna klasa ma wielu uczniów. Ale uczeń chodzi tylko do jednej klasy. (Najczęstszy typ!)</td>
+                </tr>
+                <tr>
+                    <td style="padding: 15px;"><strong>M:N</strong></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Wiele do Wielu</td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Jeden uczeń ma wiele lekcji. Jedna lekcja ma wielu uczniów. (Wymaga tabeli łączącej).</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="img-placeholder">
+    <img src="71.png" alt="baza" >
+</div>
+
+        <h2>2. Jak to zrobić w kodzie? (Foreign Key)</h2>
+        <div class="code-block">
+-- Tabela Rodzic
+CREATE TABLE Klasy (
+    id_klasy INT PRIMARY KEY,
+    nazwa VARCHAR(10)
+);
+
+-- Tabela Dziecko (Relacja 1:N)
+CREATE TABLE Uczniowie (
+    id_ucznia INT PRIMARY KEY,
+    imie VARCHAR(50),
+    id_klasy INT, -- Klucz Obcy
+    FOREIGN KEY (id_klasy) REFERENCES Klasy(id_klasy)
+);
+        </div>
+    </section>
+    <footer class="footer">
+        <p>Projekt bazy danych</p>
+    </footer>
+
+</body>
+</html>

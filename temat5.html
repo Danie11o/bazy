@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temat 2 - Modele Danych</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+  
+
+<header class="hero" style="padding: 6rem 0 4rem;">
+    <a href="index.html">
+            <img src="https://cdn-icons-png.freepik.com/512/6539/6539515.png" class="home-btn" alt="Strona Główna">
+        </a>
+        <div class="container">
+            <div class="topic-number">05</div>
+            <h1>Tabele i typy danych</h1>
+            <p class="subtitle">Fundamenty przechowywania informacji.</p>
+        </div>
+    </header>
+
+    <section class="container content-section">
+        <div style="background: rgba(59,130,246,0.1); border-left: 4px solid var(--primary); padding: 20px; margin-bottom: 40px; border-radius: 0 10px 10px 0;">
+            <strong style="color: var(--primary);">Tabela:</strong> Podstawowy obiekt w bazie. Składa się z wierszy (rekordów) i kolumn (pól). Każda kolumna musi mieć ściśle określony typ danych.
+        </div>
+
+        <h2>1. Budowa Tabeli</h2>
+        <p>Tabela wygląda jak arkusz w Excelu, ale jest bardziej rygorystyczna.</p>
+        <ul style="margin-left: 20px; margin-bottom: 20px; color: var(--text-secondary);">
+            <li><strong>Rekord (Wiersz):</strong> Pojedynczy wpis, np. jeden klient "Jan Kowalski".</li>
+            <li><strong>Pole (Kolumna):</strong> Atrybut, np. "Nazwisko" albo "Wiek".</li>
+            <li><strong>Klucz główny (PK):</strong> Kolumna, która jednoznacznie identyfikuje wiersz (np. ID).</li>
+        </ul>
+
+           <div class="img-placeholder">
+    <img src="5.png" alt="baza" height="300">
+</div>
+        <h2>2. Najważniejsze typy danych</h2>
+        <table style="width: 100%; border-collapse: collapse; margin: 30px 0; border: 1px solid #334155;">
+            <thead>
+                <tr style="background: var(--dark-secondary); text-align: left;">
+                    <th style="padding: 15px; color: var(--primary);">Typ SQL</th>
+                    <th style="padding: 15px; color: var(--primary);">Co przechowuje?</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr style="border-bottom: 1px solid #334155;">
+                    <td style="padding: 15px;"><code>INT</code></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Liczby całkowite (np. Wiek, Ilość, ID).</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #334155;">
+                    <td style="padding: 15px;"><code>VARCHAR(n)</code></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Tekst o zmiennej długości (np. Nazwisko, E-mail).</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #334155;">
+                    <td style="padding: 15px;"><code>DATE / DATETIME</code></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Daty i czas (np. Data urodzenia, Czas logowania).</td>
+                </tr>
+                <tr>
+                    <td style="padding: 15px;"><code>BOOLEAN</code></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Prawda/Fałsz (np. CzyAktywny).</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>3. Przykład kodu</h2>
+        <div class="code-block">
+CREATE TABLE Produkty (
+    KodProduktu INT AUTO_INCREMENT PRIMARY KEY,
+    Nazwa VARCHAR(100),
+    Cena DECIMAL(10, 2), -- Liczba z przecinkiem (dla walut)
+    CzyDostepny BOOLEAN
+);
+        </div>
+    </section>
+    <footer class="footer">
+        <p>Daniel Prajsnar klasa 3j</p>
+        <p>2026</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temat 2 - Modele Danych</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+
+
+<header class="hero" style="padding: 6rem 0 4rem;">
+    <a href="index.html">
+            <img src="https://cdn-icons-png.freepik.com/512/6539/6539515.png" class="home-btn" alt="Strona Główna">
+        </a>
+        <div class="container">
+            <div class="topic-number">08</div>
+            <h1>Normalizacja Baz Danych</h1>
+            <p class="subtitle">Porządkowanie danych i usuwanie bałaganu.</p>
+        </div>
+    </header>
+
+    <section class="container content-section">
+        <div style="background: rgba(59,130,246,0.1); border-left: 4px solid var(--primary); padding: 20px; margin-bottom: 40px; border-radius: 0 10px 10px 0;">
+            <strong style="color: var(--primary);">Normalizacja:</strong> To proces organizowania tabel tak, aby zmniejszyć redundancję (powtarzanie się danych) i uniknąć anomalii przy edycji. Dzielimy duże tabele na mniejsze.
+        </div>
+
+        <h2>1. Postacie Normalne (Normal Forms)</h2>
+        
+        <table style="width: 100%; border-collapse: collapse; margin: 30px 0; border: 1px solid #334155;">
+            <thead>
+                <tr style="background: var(--dark-secondary); text-align: left;">
+                    <th style="padding: 15px; color: var(--primary);">Postać</th>
+                    <th style="padding: 15px; color: var(--primary);">Zasada</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr style="border-bottom: 1px solid #334155;">
+                    <td style="padding: 15px;"><strong>1NF</strong></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">W każdej komórce tabeli jest tylko jedna wartość (dane atomowe). Np. zamiast "Jan Kowalski, Warszawa" rozbijamy na "Imie", "Nazwisko", "Miasto".</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #334155;">
+                    <td style="padding: 15px;"><strong>2NF</strong></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Musi spełniać 1NF + Każda kolumna niebędąca kluczem zależy od CAŁEGO klucza głównego.</td>
+                </tr>
+                <tr>
+                    <td style="padding: 15px;"><strong>3NF</strong></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Musi spełniać 2NF + Kolumny nie mogą zależeć od innych kolumn niebędących kluczami (brak zależności przechodnich).</td>
+                </tr>
+            </tbody>
+        </table>
+
+         <div class="img-placeholder">
+    <img src="8.webp" alt="baza" >
+</div>
+
+        <h2>2. Dlaczego normalizujemy?</h2>
+        <ul style="margin-left: 20px; color: var(--text-secondary);">
+            <li><strong>Oszczędność miejsca:</strong> Nie zapisujemy adresu "Warszawa, ul. Prosta" 1000 razy, tylko raz w tabeli Miasta.</li>
+            <li><strong>Łatwiejsza edycja:</strong> Jeśli ulica zmieni nazwę, zmieniamy ją w jednym miejscu, a nie w 1000 rekordów.</li>
+        </ul>
+    </section>
+    <footer class="footer">
+        <p>Daniel Prajsnar klasa 3j</p>
+        <p>2026</p>
+    </footer>
+
+</body>
+</html>

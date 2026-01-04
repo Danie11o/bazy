@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temat 2 - Modele Danych</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="hero" style="padding: 6rem 0 4rem;">
+        
+        <a href="index.html">
+            <img src="https://cdn-icons-png.freepik.com/512/6539/6539515.png" class="home-btn" alt="Strona Główna">
+        </a>
+        <div class="container">
+            <div class="topic-number">09</div>
+            <h1>Diagramy ERD</h1>
+            <p class="subtitle">Entity Relationship Diagram - wizualizacja projektu.</p>
+        </div>
+    </header>
+
+
+    <section class="container content-section">
+        <div style="background: rgba(59,130,246,0.1); border-left: 4px solid var(--primary); padding: 20px; margin-bottom: 40px; border-radius: 0 10px 10px 0;">
+            <strong style="color: var(--primary);">ERD:</strong> To rysunek techniczny bazy danych. Pokazuje encje (tabele), atrybuty (kolumny) i związki (linie łączące). Używa się go w fazie projektowania logicznego.
+        </div>
+
+        <h2>1. Elementy diagramu</h2>
+        <p>Do rysowania diagramów używamy standardowych symboli (notacja Chena lub Martina).</p>
+
+        <div class="img-placeholder">
+    <img src="9.png" alt="baza" >
+</div>
+
+        <table style="width: 100%; border-collapse: collapse; margin: 30px 0; border: 1px solid #334155;">
+            <thead>
+                <tr style="background: var(--dark-secondary); text-align: left;">
+                    <th style="padding: 15px; color: var(--primary);">Element</th>
+                    <th style="padding: 15px; color: var(--primary);">Kształt geometryczny</th>
+                    <th style="padding: 15px; color: var(--primary);">Znaczenie</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr style="border-bottom: 1px solid #334155;">
+                    <td style="padding: 15px;"><strong>Encja</strong></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Prostokąt</td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Obiekt, np. Uczeń, Samochód.</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #334155;">
+                    <td style="padding: 15px;"><strong>Atrybut</strong></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Elipsa (owal)</td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Cechy obiektu, np. Nazwisko, Kolor.</td>
+                </tr>
+                <tr>
+                    <td style="padding: 15px;"><strong>Związek</strong></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Romb (lub linia)</td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Relacja, np. "Posiada", "Kupuje".</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>2. Narzędzia CASE</h2>
+        <p>Diagramów nie rysuje się w Paincie. Używamy narzędzi CASE (Computer Aided Software Engineering), np.:</p>
+        <ul style="margin-left: 20px; color: var(--text-secondary);">
+            <li>MySQL Workbench (darmowy, popularny).</li>
+            <li>Microsoft Visio.</li>
+            <li>Lucidchart (online).</li>
+        </ul>
+    </section>
+    <footer class="footer">
+        <p>Daniel Prajsnar klasa 3j</p>
+        <p>2026</p>
+    </footer>
+
+</body>
+</html>

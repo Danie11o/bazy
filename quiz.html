@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz wiedzy - Bazy Danych</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <a href="index.html">
+            <img src="https://cdn-icons-png.freepik.com/512/6539/6539515.png" class="home-btn" alt="Strona Główna">
+        </a>
+
+    <header class="hero" style="padding: 6rem 0; text-align: center; display: flex; align-items: center; justify-content: center;">
+        <div class="container">
+            <div style="font-size: 4rem; font-weight: 900; color: var(--success); text-shadow: 0 0 20px rgba(16,185,129,0.5); letter-spacing: 2px; margin-bottom: 10px;">
+                QUIZ
+            </div>
+            <h1 style="font-size: 2.5rem; margin-bottom: 1rem;">Sprawdź swoją wiedzę</h1>
+            <p class="subtitle" style="font-size: 1.2rem; max-width: 600px; margin: 0 auto; opacity: 0.9;">
+                10 pytań z materiału dostępnego na stronie. Powodzenia!
+            </p>
+        </div>
+    </header>
+
+    <section class="container content-section" style="max-width: 800px; margin-top: -50px; position: relative; z-index: 2; background: var(--dark); border-radius: 20px; padding: 40px; border: 1px solid rgba(59,130,246,0.2);">
+        
+        <form id="quiz-form">
+            
+            <h3>1. Co oznacza właściwość "Atomowość" w bazie danych?</h3>
+            <label class="quiz-option"><input type="radio" name="q1" value="0"> Transakcja wykonuje się w całości albo wcale.</label>
+            <label class="quiz-option"><input type="radio" name="q1" value="1"> Baza danych składa się z małych atomów.</label>
+            <label class="quiz-option"><input type="radio" name="q1" value="2"> Dane są automatycznie usuwane po 24h.</label>
+            <hr style="border-color: rgba(255,255,255,0.1); margin: 30px 0;">
+
+            <h3>2. Który model danych jest obecnie najpopularniejszy?</h3>
+            <label class="quiz-option"><input type="radio" name="q2" value="0"> Hierarchiczny (drzewo).</label>
+            <label class="quiz-option"><input type="radio" name="q2" value="1"> Relacyjny (tabelkowy).</label>
+            <label class="quiz-option"><input type="radio" name="q2" value="2"> Graficzny (tylko obrazki).</label>
+            <hr style="border-color: rgba(255,255,255,0.1); margin: 30px 0;">
+
+            <h3>3. Czym jest DBMS (SZBD)?</h3>
+            <label class="quiz-option"><input type="radio" name="q3" value="0"> To rodzaj wirusa komputerowego.</label>
+            <label class="quiz-option"><input type="radio" name="q3" value="1"> To fizyczny dysk twardy w serwerze.</label>
+            <label class="quiz-option"><input type="radio" name="q3" value="2"> To oprogramowanie do zarządzania bazą danych.</label>
+            <hr style="border-color: rgba(255,255,255,0.1); margin: 30px 0;">
+
+            <h3>4. Gdzie fizycznie znajdują się dane w architekturze Klient-Serwer?</h3>
+            <label class="quiz-option"><input type="radio" name="q4" value="0"> Na komputerze każdego klienta.</label>
+            <label class="quiz-option"><input type="radio" name="q4" value="1"> Na centralnym serwerze bazy danych.</label>
+            <label class="quiz-option"><input type="radio" name="q4" value="2"> W drukarce sieciowej.</label>
+            <hr style="border-color: rgba(255,255,255,0.1); margin: 30px 0;">
+
+            <h3>5. Co to jest Klucz Główny (Primary Key)?</h3>
+            <label class="quiz-option"><input type="radio" name="q5" value="0"> Hasło do logowania się do systemu.</label>
+            <label class="quiz-option"><input type="radio" name="q5" value="1"> Unikalny identyfikator wiersza w tabeli.</label>
+            <label class="quiz-option"><input type="radio" name="q5" value="2"> Pierwsza kolumna z lewej strony, zawsze pusta.</label>
+            <hr style="border-color: rgba(255,255,255,0.1); margin: 30px 0;">
+
+            <h3>6. Jaki jest pierwszy etap projektowania bazy danych?</h3>
+            <label class="quiz-option"><input type="radio" name="q6" value="0"> Projektowanie Konceptualne (szkic).</label>
+            <label class="quiz-option"><input type="radio" name="q6" value="1"> Pisanie kodu SQL.</label>
+            <label class="quiz-option"><input type="radio" name="q6" value="2"> Instalacja systemu Windows.</label>
+            <hr style="border-color: rgba(255,255,255,0.1); margin: 30px 0;">
+
+            <h3>7. Jaki to typ relacji: "Jeden uczeń należy do jednej klasy, ale klasa ma wielu uczniów"?</h3>
+            <label class="quiz-option"><input type="radio" name="q7" value="0"> 1:1 (Jeden do Jednego).</label>
+            <label class="quiz-option"><input type="radio" name="q7" value="1"> M:N (Wiele do Wielu).</label>
+            <label class="quiz-option"><input type="radio" name="q7" value="2"> 1:N (Jeden do Wielu).</label>
+            <hr style="border-color: rgba(255,255,255,0.1); margin: 30px 0;">
+
+            <h3>8. Czego wymaga Pierwsza Postać Normalna (1NF)?</h3>
+            <label class="quiz-option"><input type="radio" name="q8" value="0"> Żeby tabela miała kolorowe nagłówki.</label>
+            <label class="quiz-option"><input type="radio" name="q8" value="1"> Żeby dane były atomowe (jedna wartość w komórce).</label>
+            <label class="quiz-option"><input type="radio" name="q8" value="2"> Żeby usunąć wszystkie dane o klientach.</label>
+            <hr style="border-color: rgba(255,255,255,0.1); margin: 30px 0;">
+
+            <h3>9. Jakim symbolem na diagramie ERD oznaczamy Encję (Tabelę)?</h3>
+            <label class="quiz-option"><input type="radio" name="q9" value="0"> Prostokątem.</label>
+            <label class="quiz-option"><input type="radio" name="q9" value="1"> Rombem.</label>
+            <label class="quiz-option"><input type="radio" name="q9" value="2"> Kołem.</label>
+            <hr style="border-color: rgba(255,255,255,0.1); margin: 30px 0;">
+
+            <h3>10. Która komenda SQL służy do nadawania uprawnień użytkownikowi?</h3>
+            <label class="quiz-option"><input type="radio" name="q10" value="0"> DELETE.</label>
+            <label class="quiz-option"><input type="radio" name="q10" value="1"> GRANT.</label>
+            <label class="quiz-option"><input type="radio" name="q10" value="2"> SELECT.</label>
+            <hr style="border-color: rgba(255,255,255,0.1); margin: 30px 0;">
+
+            <button type="button" class="finish-btn" onclick="checkQuiz()">
+                Zakończ Test <i class="fas fa-check-circle" style="margin-left: 10px;"></i>
+            </button>
+        </form>
+
+    </section>
+
+    <div id="quiz-modal" class="modal-overlay">
+        <div class="modal-content">
+            <i class="fas fa-trophy" style="font-size: 4rem; color: #fbbf24; margin-bottom: 20px;"></i>
+            <h2>Twój wynik</h2>
+            <div id="score-display" class="modal-score">0/10</div>
+            <p id="feedback-text" style="font-size: 1.1rem; color: var(--text-secondary); margin-bottom: 30px;">
+                Treść wiadomości...
+            </p>
+            <a href="index.html" class="cta-button" style="background: var(--primary); color: white; border: none; padding: 10px 30px;">
+                Wróć do strony głównej
+            </a>
+            <br><br>
+            <button onclick="closeModal()" style="background: none; border: none; color: var(--text-muted); cursor: pointer; text-decoration: underline;">Zamknij i sprawdź błędy</button>
+        </div>
+    </div>
+
+    <script>
+        function checkQuiz() {
+            const answers = ['0', '1', '2', '1', '1', '0', '2', '1', '0', '1'];
+            let score = 0;
+            const form = document.forms['quiz-form'];
+
+            for(let i = 1; i <= 10; i++) {
+                const selected = form['q' + i].value;
+                const options = document.getElementsByName('q' + i);
+                
+                // Reset kolorów
+                for(let opt of options) {
+                    opt.parentElement.style.border = "1px solid rgba(59, 130, 246, 0.1)";
+                    opt.parentElement.style.background = "var(--dark-secondary)";
+                }
+
+                if(selected === answers[i-1]) {
+                    score++;
+                    // Podświetl dobrą na zielono (jeśli zaznaczona)
+                    const selectedDom = document.querySelector(`input[name="q${i}"][value="${selected}"]`);
+                    if(selectedDom) {
+                        selectedDom.parentElement.style.border = "2px solid #10b981";
+                        selectedDom.parentElement.style.background = "rgba(16, 185, 129, 0.1)";
+                    }
+                } else if (selected !== "") {
+                    // Podświetl złą na czerwono
+                    const selectedDom = document.querySelector(`input[name="q${i}"][value="${selected}"]`);
+                    if(selectedDom) {
+                        selectedDom.parentElement.style.border = "2px solid #ef4444";
+                        selectedDom.parentElement.style.background = "rgba(239, 68, 68, 0.1)";
+                    }
+                    // Pokaż która była dobra
+                    const correctDom = document.querySelector(`input[name="q${i}"][value="${answers[i-1]}"]`);
+                    if(correctDom) correctDom.parentElement.style.border = "1px solid #10b981";
+                }
+            }
+
+            // OBSŁUGA MODALA (POP-UP)
+            const modal = document.getElementById('quiz-modal');
+            const scoreDisplay = document.getElementById('score-display');
+            const feedbackText = document.getElementById('feedback-text');
+
+            scoreDisplay.innerText = score + " / 10";
+
+            if(score === 10) {
+                feedbackText.innerText = "Perfekcyjnie! Jesteś mistrzem baz danych! 🏆";
+            } else if (score >= 7) {
+                feedbackText.innerText = "Bardzo dobrze! Znasz podstawy.";
+            } else if (score >= 4) {
+                feedbackText.innerText = "Nieźle, ale warto powtórzyć materiał.";
+            } else {
+                feedbackText.innerText = "Musisz jeszcze trochę poczytać. Nie poddawaj się!";
+            }
+
+            modal.style.display = "flex"; // Pokaż okno
+        }
+
+        function closeModal() {
+            document.getElementById('quiz-modal').style.display = "none";
+        }
+    </script>
+    
+ <footer class="footer">
+        <p>Daniel Prajsnar klasa 3j</p>
+        <p>2026</p>
+    </footer></body>
+</html>

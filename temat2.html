@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temat 2 - Modele Danych</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+   
+    <header class="hero" style="padding: 6rem 0 4rem;">
+        <a href="index.html">
+            <img src="https://cdn-icons-png.freepik.com/512/6539/6539515.png" class="home-btn" alt="Strona Główna">
+        </a>
+        <div class="container">
+            <div class="topic-number">02</div>
+            <h1>Modele danych i integralność</h1>
+            <p class="subtitle">Sposoby reprezentowania danych i dbanie o ich poprawność.</p>
+        </div>
+    </header>
+
+    <section class="container content-section">
+        
+        <div style="background: rgba(59,130,246,0.1); border-left: 4px solid var(--primary); padding: 20px; margin-bottom: 40px; border-radius: 0 10px 10px 0;">
+            <strong style="color: var(--primary);">W skrócie:</strong> Model danych to "szablon", według którego układamy informacje. Najważniejszy to model relacyjny (tabelkowy). Integralność to zasady, które nie pozwalają wpisać głupot do bazy.
+        </div>
+
+        <h2>1. Rodzaje modeli danych</h2>
+        <p>
+            Zanim powstały nowoczesne bazy, dane trzymano różnie. Oto ewolucja:
+        </p>
+        <ul style="margin-left: 20px; margin-bottom: 20px; color: var(--text-secondary);">
+            <li><strong>Model Hierarchiczny:</strong> Dane jak drzewo (Rodzic -> Dziecko). Trudny w obsłudze.</li>
+            <li><strong>Model Relacyjny (SQL):</strong> Dane w tabelach połączonych relacjami. Standard dzisiaj.</li>
+            <li><strong>Model Obiektowy:</strong> Dane jako obiekty (jak w programowaniu Java/C++).</li>
+            <li><strong>NoSQL:</strong> Nowoczesne podejście dla Big Data (np. dokumenty JSON).</li>
+        </ul>
+
+       <div class="img-placeholder">
+    <img src="2.jpg" alt="baza">
+</div>
+
+        <h2>2. Integralność Danych</h2>
+        <p>To mechanizmy obronne bazy danych. Zapobiegają sytuacjom, w których dane są bez sensu.</p>
+
+        <table style="width: 100%; border-collapse: collapse; margin: 30px 0; border: 1px solid #334155;">
+            <thead>
+                <tr style="background: var(--dark-secondary); text-align: left;">
+                    <th style="padding: 15px; color: var(--primary);">Rodzaj Integralności</th>
+                    <th style="padding: 15px; color: var(--primary);">Przykład błędu, który blokuje</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr style="border-bottom: 1px solid #334155;">
+                    <td style="padding: 15px;"><strong>Integralność Encji</strong></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Próba dodania ucznia bez numeru PESEL (gdy PESEL jest kluczem głównym).</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #334155;">
+                    <td style="padding: 15px;"><strong>Integralność Referencyjna</strong></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Próba przypisania oceny uczniowi, który nie istnieje w bazie.</td>
+                </tr>
+                <tr>
+                    <td style="padding: 15px;"><strong>Integralność Domeny</strong></td>
+                    <td style="padding: 15px; color: var(--text-secondary);">Wpisanie tekstu "Ala ma kota" w pole przeznaczone na Datę Urodzenia.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>3. Przykład (Kod SQL)</h2>
+        <p>Jak wymusić integralność przy tworzeniu tabeli?</p>
+        <div class="code-block">
+CREATE TABLE Uczniowie (
+    ID INT PRIMARY KEY,         -- Musi być unikalne (Encja)
+    Imie VARCHAR(50) NOT NULL,  -- Nie może być puste
+    Wiek INT CHECK (Wiek > 6)   -- Musi mieć sens (Domena)
+);
+        </div>
+
+    </section>
+    <footer class="footer">
+        <p>Daniel Prajsnar klasa 3j</p>
+        <p>2026</p>
+    </footer>
+
+</body>
+</html>
